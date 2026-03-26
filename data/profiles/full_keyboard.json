@@ -1,0 +1,39 @@
+{
+  "name": "Full Keyboard",
+  "keys": [
+    {"name": "esc", "row": 0, "col": 0},
+    {"name": "f1", "row": 0, "col": 1}, {"name": "f2", "row": 0, "col": 2}, {"name": "f3", "row": 0, "col": 3}, {"name": "f4", "row": 0, "col": 4},
+    {"name": "f5", "row": 0, "col": 5}, {"name": "f6", "row": 0, "col": 6}, {"name": "f7", "row": 0, "col": 7}, {"name": "f8", "row": 0, "col": 8},
+    {"name": "f9", "row": 0, "col": 9}, {"name": "f10", "row": 0, "col": 10}, {"name": "f11", "row": 0, "col": 11}, {"name": "f12", "row": 0, "col": 12},
+    {"name": "printscreen", "row": 0, "col": 13}, {"name": "scrolllock", "row": 0, "col": 14}, {"name": "pause", "row": 0, "col": 15},
+
+    {"name": "grave", "row": 1, "col": 0}, {"name": "1", "row": 1, "col": 1}, {"name": "2", "row": 1, "col": 2}, {"name": "3", "row": 1, "col": 3},
+    {"name": "4", "row": 1, "col": 4}, {"name": "5", "row": 1, "col": 5}, {"name": "6", "row": 1, "col": 6}, {"name": "7", "row": 1, "col": 7},
+    {"name": "8", "row": 1, "col": 8}, {"name": "9", "row": 1, "col": 9}, {"name": "0", "row": 1, "col": 10}, {"name": "minus", "row": 1, "col": 11},
+    {"name": "equal", "row": 1, "col": 12}, {"name": "backspace", "row": 1, "col": 13, "width": 2},
+
+    {"name": "tab", "row": 2, "col": 0, "width": 2}, {"name": "q", "row": 2, "col": 2}, {"name": "w", "row": 2, "col": 3}, {"name": "e", "row": 2, "col": 4},
+    {"name": "r", "row": 2, "col": 5}, {"name": "t", "row": 2, "col": 6}, {"name": "y", "row": 2, "col": 7}, {"name": "u", "row": 2, "col": 8},
+    {"name": "i", "row": 2, "col": 9}, {"name": "o", "row": 2, "col": 10}, {"name": "p", "row": 2, "col": 11}, {"name": "bracketleft", "row": 2, "col": 12},
+    {"name": "bracketright", "row": 2, "col": 13}, {"name": "backslash", "row": 2, "col": 14},
+
+    {"name": "capslock", "row": 3, "col": 0, "width": 2}, {"name": "a", "row": 3, "col": 2}, {"name": "s", "row": 3, "col": 3}, {"name": "d", "row": 3, "col": 4},
+    {"name": "f", "row": 3, "col": 5}, {"name": "g", "row": 3, "col": 6}, {"name": "h", "row": 3, "col": 7}, {"name": "j", "row": 3, "col": 8},
+    {"name": "k", "row": 3, "col": 9}, {"name": "l", "row": 3, "col": 10}, {"name": "semicolon", "row": 3, "col": 11}, {"name": "apostrophe", "row": 3, "col": 12},
+    {"name": "enter", "row": 3, "col": 13, "width": 2},
+
+    {"name": "leftshift", "row": 4, "col": 0, "width": 2}, {"name": "z", "row": 4, "col": 2}, {"name": "x", "row": 4, "col": 3}, {"name": "c", "row": 4, "col": 4},
+    {"name": "v", "row": 4, "col": 5}, {"name": "b", "row": 4, "col": 6}, {"name": "n", "row": 4, "col": 7}, {"name": "m", "row": 4, "col": 8},
+    {"name": "comma", "row": 4, "col": 9}, {"name": "period", "row": 4, "col": 10}, {"name": "slash", "row": 4, "col": 11},
+    {"name": "rightshift", "row": 4, "col": 12, "width": 2},
+
+    {"name": "leftctrl", "row": 5, "col": 0, "width": 2}, {"name": "leftmeta", "row": 5, "col": 2, "width": 2},
+    {"name": "leftalt", "row": 5, "col": 4, "width": 2}, {"name": "space", "row": 5, "col": 6, "width": 6},
+    {"name": "rightalt", "row": 5, "col": 12, "width": 2}, {"name": "rightmeta", "row": 5, "col": 14, "width": 2},
+
+    {"name": "insert", "row": 6, "col": 0}, {"name": "home", "row": 6, "col": 1}, {"name": "pageup", "row": 6, "col": 2},
+    {"name": "delete", "row": 6, "col": 3}, {"name": "end", "row": 6, "col": 4}, {"name": "pagedown", "row": 6, "col": 5},
+
+    {"name": "up", "row": 7, "col": 2}, {"name": "left", "row": 7, "col": 3, "width": 2}, {"name": "down", "row": 7, "col": 5}, {"name": "right", "row": 7, "col": 6, "width": 2}
+  ]
+}

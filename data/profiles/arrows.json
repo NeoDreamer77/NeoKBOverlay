@@ -1,0 +1,7 @@
+{
+  "name": "Arrow Keys",
+  "keys": [
+    {"name": "up", "row": 0, "col": 1},
+    {"name": "left", "row": 1, "col": 0}, {"name": "down", "row": 1, "col": 1}, {"name": "right", "row": 1, "col": 2}
+  ]
+}

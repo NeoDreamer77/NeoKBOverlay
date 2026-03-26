@@ -1,0 +1,35 @@
+app-id: com.neokb.overlay
+runtime: org.freedesktop.Platform
+runtime-version: '23.08'
+sdk: org.freedesktop.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.python3.23.08
+
+command: neokboverlay
+
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --device=all
+  - --filesystem=xdg-config/neokboverlay:create
+
+build-options:
+  append-path: /usr/lib/sdk/python3.23.08/bin
+  env:
+    PIP_DISABLE_PIP_VERSION_CHECK: "1"
+
+modules:
+  - name: neokboverlay
+    buildsystem: simple
+    build-commands:
+      - pip install --user PyQt6 evdev
+      - install -Dm755 neokboverlay -t /app/bin/
+      - install -Dm644 neokboverlay/*.py -t /app/lib/neokboverlay/
+      - install -Dm644 data/profiles/*.json -t /app/share/neokboverlay/profiles/
+    sources:
+      - type: dir
+        path: .
+        excludes:
+          - flatpak/
+          - .git/

@@ -1,0 +1,10 @@
+{
+  "name": "WASD",
+  "keys": [
+    {"name": "w", "row": 0, "col": 1},
+    {"name": "a", "row": 1, "col": 0}, {"name": "s", "row": 1, "col": 1}, {"name": "d", "row": 1, "col": 2},
+    {"name": "space", "row": 2, "col": 0, "width": 3},
+    {"name": "shift", "row": 2, "col": 3, "width": 2},
+    {"name": "ctrl", "row": 2, "col": 5, "width": 2}
+  ]
+}
